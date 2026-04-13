@@ -156,7 +156,7 @@ class PipelineState(TypedDict):
     # Core data — agents read and write into these
     watchlist: list[str]                        # ordered ticker symbols
     ticker_analyses: dict[str, TickerAnalysis]  # the main per-ticker store
-    portfolio: PortfolioState
+    portfolio: PortfolioState | None
 
     # Outputs
     decisions: list[TradeDecision]

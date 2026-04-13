@@ -4,8 +4,8 @@ from yfinance import EquityQuery
 import pandas as pd
 from datetime import datetime
 from typing import Any
-from config import SCREENER_CONFIG
-from ..state.schema import *
+from .config import SCREENER_CONFIG
+from .schema import *
 
 
 def volume_scaler(volume: float) -> float:
@@ -109,7 +109,7 @@ def enrich_candidates(df: pd.DataFrame) -> pd.DataFrame:
     else:
         scaled = volume_scaler(df["averageDailyVolume3Month"])
         df["vol_ratio"] = (df["regularMarketVolume"] / scaled).round(2)
-        df["volume_surge"] = df["vol_ratio"] >= 1.5
+        df["volume_surge"] = df["vol_ratio"] >= SCREENER_CONFIG["volume_surge_min"]
         
         
     total = len(df)
@@ -150,11 +150,10 @@ def enrich_candidates(df: pd.DataFrame) -> pd.DataFrame:
     # )
 
 
-    df["volume_surge"] = df["vol_ratio"] >= 1.5
 
     # ── Apply MA filters now that we have the columns ──────────────────────
     df = df[df["above_50ma"] & df["50ma_above_200ma"] & df["volume_surge"]]
-
+    print(len(df))
     return df.reset_index(drop=True)
 
 SCREENER_OUTPUT_COLS = [

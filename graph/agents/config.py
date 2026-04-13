@@ -7,4 +7,5 @@ SCREENER_CONFIG = {
     "beta_min": 0.8,
     "beta_max": 2.5,
     "region": "us",
+    "volume_surge_min": 1.2,
 }
