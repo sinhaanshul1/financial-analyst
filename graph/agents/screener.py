@@ -111,7 +111,6 @@ def enrich_candidates(df: pd.DataFrame) -> pd.DataFrame:
         df["vol_ratio"] = (df["regularMarketVolume"] / scaled).round(2)
         df["volume_surge"] = df["vol_ratio"] >= SCREENER_CONFIG["volume_surge_min"]
         
-        
     total = len(df)
     print(f"Raw candidates:          {total}")
     print(f"Pass above_50ma:         {df['above_50ma'].sum()}")
