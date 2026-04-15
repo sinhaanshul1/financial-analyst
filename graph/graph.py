@@ -31,4 +31,8 @@ graph.add_edge("technical", END)
 app = graph.compile()
 
 if __name__ == "__main__":
-    app.invoke(state_init)
+    final_state = app.invoke(state_init)
+    
+    import pprint
+    print("\n=== FINAL PIPELINE STATE ===")
+    pprint.pprint(final_state)
