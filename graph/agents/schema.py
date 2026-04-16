@@ -1,6 +1,6 @@
 from __future__ import annotations
 from datetime import datetime
-from typing import Annotated, Literal, TypedDict
+from typing import Annotated, List, Literal, Optional, TypedDict
 from pydantic import BaseModel, Field
 
 from langgraph.graph.message import add_messages
@@ -164,3 +164,33 @@ class PipelineState(TypedDict):
 
     # LangGraph message history (required for LLM agents)
     messages: Annotated[list, add_messages]
+    
+class SignalScores(BaseModel):
+    # These match your 'signal_scores' dictionary
+    technical: float
+    sentiment: float
+    fundamental: float
+
+class TradeDecision(BaseModel):
+    rank: int
+    ticker: str
+    decision: Literal["strong_buy", "buy", "watch", "sell", "pass"]
+    confidence: float
+    
+    # Optional fields for when decision is 'watch' or 'pass'
+    entry_price: Optional[float] = None
+    stop_loss: Optional[float] = None
+    take_profit: Optional[float] = None
+    position_size_usd: Optional[float] = None
+    hold_days_est: Optional[int] = None
+    
+    primary_signal: str
+    signal_scores: SignalScores
+    
+    note: str
+    risks: str
+    watchlist_reason: Optional[str] = None
+
+# This is the top-level container for your list
+class FinalTradeList(BaseModel):
+    recommendations: List[TradeDecision]

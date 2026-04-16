@@ -113,7 +113,7 @@ def technical_node(state: dict) -> dict:
             print(tech_result)
             # Update the state dict
             if ticker in ticker_analyses:
-                ticker_analyses[ticker]["technical"] = tech_result
+                ticker_analyses[ticker]["technical"] = tech_result.model_dump()
                 # You can also update the analysis_status here if you wish
                 
         except Exception as e:

@@ -182,7 +182,7 @@ def calculate_confidence(articles: list[dict]) -> float:
 
 # ── Main agent function ───────────────────────────────────────────────────────
 
-def sentiment_analysis_node(state: dict) -> dict:
+def sentiment_node(state: dict) -> dict:
     """
     LangGraph node. Runs sentiment analysis for every ticker
     in ticker_analyses and writes results back to state.

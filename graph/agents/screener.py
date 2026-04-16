@@ -24,7 +24,7 @@ def volume_scaler(volume: float) -> float:
     else:
         elapsed = (now - market_open).total_seconds()
         total = (market_close - market_open).total_seconds()
-        return volume * (total / elapsed)
+        return volume * (elapsed / total)
 
 
 def build_swing_query() -> EquityQuery:
@@ -109,6 +109,7 @@ def enrich_candidates(df: pd.DataFrame) -> pd.DataFrame:
     else:
         scaled = volume_scaler(df["averageDailyVolume3Month"])
         df["vol_ratio"] = (df["regularMarketVolume"] / scaled).round(2)
+        # print("Volume ratio for ", df["symbol"].tolist(), ": ", df["vol_ratio"].tolist())
         df["volume_surge"] = df["vol_ratio"] >= SCREENER_CONFIG["volume_surge_min"]
         
     total = len(df)
@@ -149,7 +150,8 @@ def enrich_candidates(df: pd.DataFrame) -> pd.DataFrame:
     # )
 
 
-
+    print("Volume ratios: ", df[["symbol", "vol_ratio", ]].to_dict(orient="records"))
+    print(len(df))
     # ── Apply MA filters now that we have the columns ──────────────────────
     df = df[df["above_50ma"] & df["50ma_above_200ma"] & df["volume_surge"]]
     print(len(df))
@@ -161,7 +163,6 @@ SCREENER_OUTPUT_COLS = [
     "regularMarketPrice",
     "averageDailyVolume3Month",
     "regularMarketVolume",
-    
     "marketCap",
     "beta",
     "fiftyDayAverage",
@@ -194,6 +195,7 @@ def screener_node(state: PipelineState) -> dict:
 
         # Enrich with derived fields
         enriched = enrich_candidates(raw)
+        # enriched = raw[raw["symbol"] == "MRVL"].copy()  # TEMP — just test with Marvell
 
         # Rank and take top 25
         # ranked = rank_candidates(enriched, top_n=25)
