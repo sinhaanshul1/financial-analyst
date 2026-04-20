@@ -1,391 +1,197 @@
 {
-    "runtime_start": "2026-04-16 12:20:25.755914-04:00",
+    "runtime_start": "2026-04-19 21:33:46.482309-04:00",
     "mode": "screen",
     "watchlist": [
-        "KEY",
-        "PL",
-        "USB",
-        "AXTI",
+        "UMC",
         "STM",
         "ON",
-        "AMKR",
+        "FNB",
+        "AA",
+        "CFG",
+        "SIRI",
         "BK",
-        "LYV",
-        "SEE"
+        "APLE",
+        "CALY",
+        "RVMD",
+        "APG"
     ],
     "ticker_analyses": {
-        "KEY": {
-            "ticker": "KEY",
+        "UMC": {
+            "ticker": "UMC",
             "screener_meta": {
-                "price": 21.815,
-                "volume": 12310674,
-                "avg_volume_3m": 16484331,
-                "vol_ratio": 1.71,
-                "market_cap": 23770660864,
+                "price": 11.66,
+                "volume": 18839071,
+                "avg_volume_3m": 10238406,
+                "vol_ratio": 1.84,
+                "market_cap": 29593677824,
                 "beta": null,
-                "ema_50": 20.8314,
-                "ema_200": 19.4157,
-                "week52_high": 23.35,
-                "week52_low": 13.68,
-                "week52_chg_pct": 51.15627,
-                "dist_from_high": 0.0657,
+                "ema_50": 9.7466,
+                "ema_200": 8.21375,
+                "week52_high": 12.68,
+                "week52_low": 6.56,
+                "week52_chg_pct": 73.51191,
+                "dist_from_high": 0.0804,
                 "range_position": null,
                 "sector": null,
                 "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
             },
             "fundamental": {
                 "quality_flag": "pass",
-                "valuation_stance": "cheap",
+                "valuation_stance": "fair",
                 "earnings_momentum": "accelerating",
-                "pe_ratio": 14.3519745,
-                "debt_to_equity": null,
-                "revenue_growth_qoq": 1.315,
+                "pe_ratio": 22.423077,
+                "debt_to_equity": 20.789,
+                "revenue_growth_qoq": 0.024,
                 "catalyst_dates": [],
                 "insider_activity": "neutral",
-                "short_interest_pct": 0.0,
-                "summary": "KEY shows accelerating earnings momentum with a cheap valuation.",
-                "analyzed_at": "2026-04-16 16:20:28.740773+00:00"
+                "short_interest_pct": 0.0128999995,
+                "summary": "UMC shows accelerating earnings momentum with a fair valuation.",
+                "analyzed_at": "2026-04-20 01:33:50.125737+00:00"
             },
             "sentiment": {
-                "score": "0.34",
+                "score": "0.21",
                 "confidence": 0.87,
                 "direction": "bullish",
                 "catalyst_flags": [
                     "earnings_beat"
                 ],
-                "news_summary": "KeyCorp trades lower despite Q1 beat as net interest margin falls short of expectations (KEY:NYSE) - Seeking Alpha | Higher NII & Loan Growth to Support State Street's Q1 Earnings | KEY Q1 Earnings Beat as NII & Fee Income Grow Y/Y & Provisions Dip",
+                "news_summary": "United Microelectronics Corp (UMC) Q4 2025 Earnings Call Highlights: Strong Revenue Growth and ... | United Airlines Stock Is Down 20% From Its High. Is UAL a Buy Before Q1 2026 Earnings? - TIKR.com | United Microelectronics (UMC) Touches 3-Year high on New Memory Development",
                 "sources_scanned": 20,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
             },
             "technical": {
                 "signal_strength": 0.0,
                 "setup_type": "none",
                 "trend_direction": "up",
                 "key_levels": {
-                    "support": 18.73,
-                    "resistance": 22.08
+                    "support": 8.29,
+                    "resistance": 11.86
                 },
                 "indicators": {
-                    "rsi": 67.43,
-                    "macd_hist": 0.2011,
-                    "ema_20": 20.84,
-                    "ema_50": 20.56
+                    "rsi": 76.64,
+                    "macd_hist": 0.2653,
+                    "ema_20": 9.73,
+                    "ema_50": 9.56
                 },
                 "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:26.826872+00:00"
+                "analyzed_at": "2026-04-20 01:33:47.532140+00:00"
             },
             "risk": null,
             "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
-        },
-        "PL": {
-            "ticker": "PL",
-            "screener_meta": {
-                "price": 38.37,
-                "volume": 11658857,
-                "avg_volume_3m": 13794455,
-                "vol_ratio": 1.93,
-                "market_cap": 13281737728,
-                "beta": null,
-                "ema_50": 27.493,
-                "ema_200": 16.606,
-                "week52_high": 39.01,
-                "week52_low": 2.92,
-                "week52_chg_pct": 965.3251,
-                "dist_from_high": 0.0164,
-                "range_position": null,
-                "sector": null,
-                "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
-            },
-            "fundamental": {
-                "quality_flag": "flag",
-                "valuation_stance": "fair",
-                "earnings_momentum": "flat",
-                "pe_ratio": null,
-                "debt_to_equity": 245.437,
-                "revenue_growth_qoq": 0.411,
-                "catalyst_dates": [],
-                "insider_activity": "neutral",
-                "short_interest_pct": 0.1427,
-                "summary": "PL shows flat earnings momentum with a fair valuation.",
-                "analyzed_at": "2026-04-16 16:20:28.929265+00:00"
-            },
-            "sentiment": {
-                "score": "0.138",
-                "confidence": 0.87,
-                "direction": "bullish",
-                "catalyst_flags": [
-                    "earnings_beat",
-                    "downgrade"
-                ],
-                "news_summary": "5 Space Stocks Already Climbing Ahead of the SpaceX IPO - MarketBeat | 5 Space Stocks Already Climbing Ahead of the SpaceX IPO | Planet Labs (PL) Stock Rises As Defense Push and AI Satellites Drive Momentum - MEXC",
-                "sources_scanned": 20,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
-            },
-            "technical": {
-                "signal_strength": 0.3,
-                "setup_type": "macd_crossover",
-                "trend_direction": "up",
-                "key_levels": {
-                    "support": 23.94,
-                    "resistance": 39.01
-                },
-                "indicators": {
-                    "rsi": 65.63,
-                    "macd_hist": 0.128,
-                    "ema_20": 32.89,
-                    "ema_50": 29.04
-                },
-                "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:26.927563+00:00"
-            },
-            "risk": null,
-            "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
-        },
-        "USB": {
-            "ticker": "USB",
-            "screener_meta": {
-                "price": 55.77,
-                "volume": 7311851,
-                "avg_volume_3m": 10941118,
-                "vol_ratio": 1.53,
-                "market_cap": 86649610240,
-                "beta": null,
-                "ema_50": 54.8052,
-                "ema_200": 50.60625,
-                "week52_high": 61.19,
-                "week52_low": 37.24,
-                "week52_chg_pct": 47.56545,
-                "dist_from_high": 0.0886,
-                "range_position": null,
-                "sector": null,
-                "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
-            },
-            "fundamental": {
-                "quality_flag": "pass",
-                "valuation_stance": "cheap",
-                "earnings_momentum": "accelerating",
-                "pe_ratio": 12.072512,
-                "debt_to_equity": null,
-                "revenue_growth_qoq": 0.053,
-                "catalyst_dates": [],
-                "insider_activity": "neutral",
-                "short_interest_pct": 0.0,
-                "summary": "USB shows accelerating earnings momentum with a cheap valuation.",
-                "analyzed_at": "2026-04-16 16:20:29.130821+00:00"
-            },
-            "sentiment": {
-                "score": "0.207",
-                "confidence": 0.87,
-                "direction": "bullish",
-                "catalyst_flags": [
-                    "upgrade"
-                ],
-                "news_summary": "U.S. Bancorp Q1 earnings reflect strong loan growth, improved payments (USB:NYSE) - Seeking Alpha | Higher NII & Loan Growth to Support U.S. Bancorp's Q1 Earnings | U.S. Bancorp (NYSE:USB) Reports Q1 CY2026 In Line With Expectations",
-                "sources_scanned": 20,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
-            },
-            "technical": {
-                "signal_strength": 0.0,
-                "setup_type": "none",
-                "trend_direction": "up",
-                "key_levels": {
-                    "support": 49.88,
-                    "resistance": 56.76
-                },
-                "indicators": {
-                    "rsi": 61.56,
-                    "macd_hist": 0.5018,
-                    "ema_20": 54.17,
-                    "ema_50": 53.64
-                },
-                "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:27.075607+00:00"
-            },
-            "risk": null,
-            "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
-        },
-        "AXTI": {
-            "ticker": "AXTI",
-            "screener_meta": {
-                "price": 76.09,
-                "volume": 10837281,
-                "avg_volume_3m": 10036266,
-                "vol_ratio": 2.47,
-                "market_cap": 4228975360,
-                "beta": null,
-                "ema_50": 43.2474,
-                "ema_200": 16.95,
-                "week52_high": 77.145,
-                "week52_low": 1.14,
-                "week52_chg_pct": 5188.2354,
-                "dist_from_high": 0.0137,
-                "range_position": null,
-                "sector": null,
-                "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
-            },
-            "fundamental": {
-                "quality_flag": "flag",
-                "valuation_stance": "fair",
-                "earnings_momentum": "flat",
-                "pe_ratio": null,
-                "debt_to_equity": 20.923,
-                "revenue_growth_qoq": -0.082,
-                "catalyst_dates": [],
-                "insider_activity": "neutral",
-                "short_interest_pct": 0.1175,
-                "summary": "AXTI shows flat earnings momentum with a fair valuation.",
-                "analyzed_at": "2026-04-16 16:20:29.299680+00:00"
-            },
-            "sentiment": {
-                "score": "0.074",
-                "confidence": 0.87,
-                "direction": "bullish",
-                "catalyst_flags": [
-                    "earnings_beat",
-                    "downgrade"
-                ],
-                "news_summary": "AXT (AXTI) Is Down 12.8% After Boosting Share Capacity To Fund AI-Focused Indium Phosphide Expansion | AXT slides 12% as valuation worries and pre-earnings volatility hit shares after a sharp run-up - Quiver Quantitative | AXT Stock Drops 5.2% - Analysts Weigh In - National Today",
-                "sources_scanned": 19,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
-            },
-            "technical": {
-                "signal_strength": 0.0,
-                "setup_type": "none",
-                "trend_direction": "up",
-                "key_levels": {
-                    "support": 39.7,
-                    "resistance": 77.14
-                },
-                "indicators": {
-                    "rsi": 65.13,
-                    "macd_hist": 1.0578,
-                    "ema_20": 57.98,
-                    "ema_50": 46.81
-                },
-                "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:27.246895+00:00"
-            },
-            "risk": null,
-            "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
         },
         "STM": {
             "ticker": "STM",
             "screener_meta": {
-                "price": 41.345,
-                "volume": 7192637,
-                "avg_volume_3m": 8695743,
-                "vol_ratio": 1.89,
-                "market_cap": 36746121216,
+                "price": 44.22,
+                "volume": 19643228,
+                "avg_volume_3m": 8929509,
+                "vol_ratio": 2.2,
+                "market_cap": 39301328896,
                 "beta": null,
-                "ema_50": 33.7882,
-                "ema_200": 28.7462,
-                "week52_high": 41.44,
+                "ema_50": 34.3602,
+                "ema_200": 28.87275,
+                "week52_high": 44.64,
                 "week52_low": 19.55,
-                "week52_chg_pct": 100.789734,
-                "dist_from_high": 0.0023,
+                "week52_chg_pct": 120.98952,
+                "dist_from_high": 0.0094,
                 "range_position": null,
                 "sector": null,
                 "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
             },
             "fundamental": {
                 "quality_flag": "pass",
                 "valuation_stance": "stretched",
                 "earnings_momentum": "accelerating",
-                "pe_ratio": 229.69444,
+                "pe_ratio": 245.66666,
                 "debt_to_equity": 12.916,
                 "revenue_growth_qoq": 0.002,
                 "catalyst_dates": [],
                 "insider_activity": "neutral",
                 "short_interest_pct": 0.0177,
                 "summary": "STM shows accelerating earnings momentum with a stretched valuation.",
-                "analyzed_at": "2026-04-16 16:20:29.470518+00:00"
+                "analyzed_at": "2026-04-20 01:33:50.295680+00:00"
             },
             "sentiment": {
-                "score": "0.128",
+                "score": "0.053",
                 "confidence": 0.87,
                 "direction": "bullish",
                 "catalyst_flags": [
                     "earnings_beat",
-                    "fda_catalyst"
+                    "upgrade",
+                    "downgrade"
                 ],
-                "news_summary": "STMicroelectronics (STM) Projected to Post Quarterly Earnings on Thursday - MarketBeat | STMicroelectronics (STM) Expands 800V Portfolio with Nvidia Collaboration | STMicroelectronics Stock Surges on AWS Partnership - Schaeffer's Investment Research",
+                "news_summary": "STMicroelectronics (STM) Expands 800V Portfolio with Nvidia Collaboration | STMicroelectronics (STM) Expands 800V Portfolio with Nvidia Collaboration - Yahoo Finance | A Look At STMicroelectronics (ENXTPA:STMPA) Valuation As Shares Show Mixed Recent Momentum",
                 "sources_scanned": 19,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
             },
             "technical": {
-                "signal_strength": 0.4,
+                "signal_strength": 0.8,
                 "setup_type": "breakout_watch",
                 "trend_direction": "up",
                 "key_levels": {
                     "support": 30.29,
-                    "resistance": 41.44
+                    "resistance": 44.64
                 },
                 "indicators": {
-                    "rsi": 75.17,
-                    "macd_hist": 0.675,
-                    "ema_20": 36.85,
-                    "ema_50": 34.06
+                    "rsi": 80.43,
+                    "macd_hist": 0.7939,
+                    "ema_20": 37.57,
+                    "ema_50": 34.45
                 },
-                "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:27.413097+00:00"
+                "volume_confirmation": true,
+                "analyzed_at": "2026-04-20 01:33:47.860954+00:00"
             },
             "risk": null,
             "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
         },
         "ON": {
             "ticker": "ON",
             "screener_meta": {
-                "price": 79.9,
-                "volume": 10752287,
-                "avg_volume_3m": 8381588,
-                "vol_ratio": 2.94,
-                "market_cap": 31482243072,
+                "price": 83.01,
+                "volume": 15464303,
+                "avg_volume_3m": 8676737,
+                "vol_ratio": 1.78,
+                "market_cap": 32707645440,
                 "beta": null,
-                "ema_50": 64.3814,
-                "ema_200": 56.0249,
-                "week52_high": 80.5,
+                "ema_50": 65.2104,
+                "ema_200": 56.30955,
+                "week52_high": 83.52,
                 "week52_low": 33.2,
-                "week52_chg_pct": 109.09352,
-                "dist_from_high": 0.0075,
+                "week52_chg_pct": 138.94646,
+                "dist_from_high": 0.0061,
                 "range_position": null,
                 "sector": null,
                 "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
             },
             "fundamental": {
                 "quality_flag": "flag",
                 "valuation_stance": "stretched",
                 "earnings_momentum": "accelerating",
-                "pe_ratio": 275.48276,
+                "pe_ratio": 286.2414,
                 "debt_to_equity": 42.294,
                 "revenue_growth_qoq": -0.112,
                 "catalyst_dates": [],
                 "insider_activity": "neutral",
-                "short_interest_pct": 0.1196,
+                "short_interest_pct": 0.106300004,
                 "summary": "ON shows accelerating earnings momentum with a stretched valuation.",
-                "analyzed_at": "2026-04-16 16:20:29.635867+00:00"
+                "analyzed_at": "2026-04-20 01:33:50.503824+00:00"
             },
             "sentiment": {
-                "score": "0.105",
+                "score": "-0.011",
                 "confidence": 0.87,
-                "direction": "bullish",
+                "direction": "neutral",
                 "catalyst_flags": [
                     "upgrade",
                     "buyback"
                 ],
-                "news_summary": "Silver faces sixth year of deficit with stock drawdown raising squeeze risks, research shows - Reuters | ON Semiconductor Corp. (ON) Rises Higher Than Market: Key Facts | Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Prepares to Block Strait of Hormuz",
+                "news_summary": "Schwab Earnings: Cash Management Concerns Weigh on Stock Despite Robust Results - Morningstar | Silver faces sixth year of deficit with stock drawdown raising squeeze risks, research shows - Reuters | ON Semiconductor Corp. (ON) Rises Higher Than Market: Key Facts",
                 "sources_scanned": 15,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
             },
             "technical": {
                 "signal_strength": 0.8,
@@ -393,282 +199,607 @@
                 "trend_direction": "up",
                 "key_levels": {
                     "support": 55.03,
-                    "resistance": 80.5
+                    "resistance": 83.52
                 },
                 "indicators": {
-                    "rsi": 78.94,
-                    "macd_hist": 1.7299,
-                    "ema_20": 66.93,
-                    "ema_50": 64.03
+                    "rsi": 81.35,
+                    "macd_hist": 2.0725,
+                    "ema_20": 68.46,
+                    "ema_50": 64.77
                 },
                 "volume_confirmation": true,
-                "analyzed_at": "2026-04-16 16:20:27.510078+00:00"
+                "analyzed_at": "2026-04-20 01:33:47.985757+00:00"
             },
             "risk": null,
             "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
         },
-        "AMKR": {
-            "ticker": "AMKR",
+        "FNB": {
+            "ticker": "FNB",
             "screener_meta": {
-                "price": 63.33,
-                "volume": 3337353,
-                "avg_volume_3m": 4138161,
-                "vol_ratio": 1.85,
-                "market_cap": 15693885440,
+                "price": 17.94,
+                "volume": 13785134,
+                "avg_volume_3m": 8071212,
+                "vol_ratio": 1.71,
+                "market_cap": 6411559424,
                 "beta": null,
-                "ema_50": 48.1236,
-                "ema_200": 36.48035,
-                "week52_high": 64.8,
-                "week52_low": 15.24,
-                "week52_chg_pct": 273.95114,
-                "dist_from_high": 0.0227,
+                "ema_50": 17.2068,
+                "ema_200": 16.56345,
+                "week52_high": 19.14,
+                "week52_low": 12.33,
+                "week52_chg_pct": 44.096386,
+                "dist_from_high": 0.0627,
                 "range_position": null,
                 "sector": null,
                 "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
             },
             "fundamental": {
                 "quality_flag": "pass",
-                "valuation_stance": "fair",
+                "valuation_stance": "cheap",
                 "earnings_momentum": "accelerating",
-                "pe_ratio": 42.22333,
-                "debt_to_equity": 36.97,
-                "revenue_growth_qoq": 0.159,
+                "pe_ratio": 11.074075,
+                "debt_to_equity": null,
+                "revenue_growth_qoq": 0.096,
                 "catalyst_dates": [],
                 "insider_activity": "neutral",
-                "short_interest_pct": 0.0573,
-                "summary": "AMKR shows accelerating earnings momentum with a fair valuation.",
-                "analyzed_at": "2026-04-16 16:20:29.932670+00:00"
+                "short_interest_pct": 0.0774,
+                "summary": "FNB shows accelerating earnings momentum with a cheap valuation.",
+                "analyzed_at": "2026-04-20 01:33:50.670271+00:00"
             },
             "sentiment": {
-                "score": "0.007",
+                "score": "0.212",
                 "confidence": 0.87,
-                "direction": "neutral",
+                "direction": "bullish",
                 "catalyst_flags": [
-                    "earnings_beat"
+                    "buyback"
                 ],
-                "news_summary": "Amkor Technology (AMKR) Is Up 24.1% After AI Packaging Momentum Attracts Bigger Institutional Interest | 10-Day Rally Sends Amkor Technology Stock Up 49% - Trefis | Why Amkor\u2019s Stock Is Sliding After AI Breakthrough - TipRanks",
-                "sources_scanned": 18,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
+                "news_summary": "F.N.B. Corporation (NYSE:FNB) Reports Sales Below Analyst Estimates In Q1 CY2026 Earnings - StockStory | F.N.B. Corporation's Continued Strong Financial Performance Leads to an 8% Increase to the Quarterly Common Stock Cash Dividend and the Authorization of a New $250 Million Share Repurchase Program - PR Newswire | F N B Corp (FNB) Q1 2026 Earnings Call Highlights: Strong EPS Growth and Strategic Initiatives ...",
+                "sources_scanned": 15,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
             },
             "technical": {
                 "signal_strength": 0.0,
                 "setup_type": "none",
                 "trend_direction": "up",
                 "key_levels": {
-                    "support": 40.69,
-                    "resistance": 64.8
+                    "support": 15.81,
+                    "resistance": 18.22
                 },
                 "indicators": {
-                    "rsi": 72.54,
-                    "macd_hist": 1.7187,
-                    "ema_20": 52.75,
-                    "ema_50": 49.12
+                    "rsi": 62.12,
+                    "macd_hist": 0.1142,
+                    "ema_20": 17.26,
+                    "ema_50": 17.08
                 },
                 "volume_confirmation": true,
-                "analyzed_at": "2026-04-16 16:20:27.628453+00:00"
+                "analyzed_at": "2026-04-20 01:33:48.175892+00:00"
             },
             "risk": null,
             "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
         },
-        "BK": {
-            "ticker": "BK",
+        "AA": {
+            "ticker": "AA",
             "screener_meta": {
-                "price": 134.095,
-                "volume": 3044902,
-                "avg_volume_3m": 3670083,
-                "vol_ratio": 1.9,
-                "market_cap": 93511032832,
+                "price": 65.62,
+                "volume": 10620517,
+                "avg_volume_3m": 7008266,
+                "vol_ratio": 1.52,
+                "market_cap": 17314664448,
                 "beta": null,
-                "ema_50": 119.8146,
-                "ema_200": 111.1041,
-                "week52_high": 134.98,
-                "week52_low": 73.55,
-                "week52_chg_pct": 72.85826,
-                "dist_from_high": 0.0066,
+                "ema_50": 63.724,
+                "ema_200": 45.88965,
+                "week52_high": 75.7,
+                "week52_low": 22.68,
+                "week52_chg_pct": 181.63089,
+                "dist_from_high": 0.1332,
                 "range_position": null,
                 "sector": null,
                 "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
+            },
+            "fundamental": {
+                "quality_flag": "flag",
+                "valuation_stance": "fair",
+                "earnings_momentum": "accelerating",
+                "pe_ratio": 15.016019,
+                "debt_to_equity": 37.019,
+                "revenue_growth_qoq": -0.052,
+                "catalyst_dates": [],
+                "insider_activity": "neutral",
+                "short_interest_pct": 0.026400002,
+                "summary": "AA shows accelerating earnings momentum with a fair valuation.",
+                "analyzed_at": "2026-04-20 01:33:50.839624+00:00"
+            },
+            "sentiment": {
+                "score": "-0.037",
+                "confidence": 0.87,
+                "direction": "neutral",
+                "catalyst_flags": [
+                    "earnings_miss"
+                ],
+                "news_summary": "Alcoa Misses Expectations Despite Rising Aluminum Prices. The Stock Is Falling. - Barron's | Alcoa Corporation (AA) Stock Falls on Q1 2026 Earnings - Quiver Quantitative | Alcoa Stock Drops 3% As Aluminum Producer Misses Quarterly Earnings Estimates - TIKR.com",
+                "sources_scanned": 17,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
+            },
+            "technical": {
+                "signal_strength": 0.0,
+                "setup_type": "none",
+                "trend_direction": "sideways",
+                "key_levels": {
+                    "support": 55.06,
+                    "resistance": 75.7
+                },
+                "indicators": {
+                    "rsi": 47.07,
+                    "macd_hist": -0.273,
+                    "ema_20": 68.02,
+                    "ema_50": 64.04
+                },
+                "volume_confirmation": true,
+                "analyzed_at": "2026-04-20 01:33:48.374952+00:00"
+            },
+            "risk": null,
+            "analysis_status": "pending",
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
+        },
+        "CFG": {
+            "ticker": "CFG",
+            "screener_meta": {
+                "price": 64.45,
+                "volume": 8503516,
+                "avg_volume_3m": 5373453,
+                "vol_ratio": 1.58,
+                "market_cap": 27457218560,
+                "beta": null,
+                "ema_50": 61.5994,
+                "ema_200": 55.4411,
+                "week52_high": 68.79,
+                "week52_low": 33.95,
+                "week52_chg_pct": 86.86576,
+                "dist_from_high": 0.0631,
+                "range_position": null,
+                "sector": null,
+                "industry": null,
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
             },
             "fundamental": {
                 "quality_flag": "pass",
                 "valuation_stance": "fair",
                 "earnings_momentum": "accelerating",
-                "pe_ratio": 18.120945,
+                "pe_ratio": 15.2725115,
                 "debt_to_equity": null,
-                "revenue_growth_qoq": 0.078,
+                "revenue_growth_qoq": 0.138,
                 "catalyst_dates": [],
                 "insider_activity": "neutral",
                 "short_interest_pct": 0.0001,
-                "summary": "BK shows accelerating earnings momentum with a fair valuation.",
-                "analyzed_at": "2026-04-16 16:20:30.168623+00:00"
+                "summary": "CFG shows accelerating earnings momentum with a fair valuation.",
+                "analyzed_at": "2026-04-20 01:33:51.019687+00:00"
             },
             "sentiment": {
-                "score": "0.318",
+                "score": "0.421",
+                "confidence": 0.87,
+                "direction": "bullish",
+                "catalyst_flags": [
+                    "earnings_beat"
+                ],
+                "news_summary": "Citizens Financial Group Inc (CFG) Q1 2026 Earnings Call Highlights: Strong EPS Growth and ... | M&T Bank Q1 Earnings Beat on Strong Y/Y NII & Fee Income Growth | Citizens Financial Group (NYSE:CFG) Stock Price Expected to Rise, Truist Financial Analyst Says - MarketBeat",
+                "sources_scanned": 17,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
+            },
+            "technical": {
+                "signal_strength": 0.0,
+                "setup_type": "none",
+                "trend_direction": "up",
+                "key_levels": {
+                    "support": 56.32,
+                    "resistance": 66.06
+                },
+                "indicators": {
+                    "rsi": 63.57,
+                    "macd_hist": 0.4726,
+                    "ema_20": 62.34,
+                    "ema_50": 61.11
+                },
+                "volume_confirmation": false,
+                "analyzed_at": "2026-04-20 01:33:48.499055+00:00"
+            },
+            "risk": null,
+            "analysis_status": "pending",
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
+        },
+        "SIRI": {
+            "ticker": "SIRI",
+            "screener_meta": {
+                "price": 25.48,
+                "volume": 7545414,
+                "avg_volume_3m": 4720766,
+                "vol_ratio": 1.6,
+                "market_cap": 8575302656,
+                "beta": null,
+                "ema_50": 22.4398,
+                "ema_200": 22.1529,
+                "week52_high": 25.91,
+                "week52_low": 19.41,
+                "week52_chg_pct": 26.388884,
+                "dist_from_high": 0.0166,
+                "range_position": null,
+                "sector": null,
+                "industry": null,
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
+            },
+            "fundamental": {
+                "quality_flag": "pass",
+                "valuation_stance": "cheap",
+                "earnings_momentum": "accelerating",
+                "pe_ratio": 11.426008,
+                "debt_to_equity": 86.327,
+                "revenue_growth_qoq": 0.002,
+                "catalyst_dates": [],
+                "insider_activity": "neutral",
+                "short_interest_pct": 0.154,
+                "summary": "SIRI shows accelerating earnings momentum with a cheap valuation.",
+                "analyzed_at": "2026-04-20 01:33:51.252955+00:00"
+            },
+            "sentiment": {
+                "score": "0.124",
                 "confidence": 0.87,
                 "direction": "bullish",
                 "catalyst_flags": [
                     "earnings_beat",
-                    "buyback",
-                    "fda_catalyst"
+                    "upgrade"
                 ],
-                "news_summary": "Charles Schwab Earnings Beat Estimates. The Stock Is Dropping. - Barron's | Bank of New York Mellon sees strongest quarterly sales performance, $10B share buybacks announced (BK:NYSE) - Seeking Alpha | BNY (NYSE:BK) Delivers Impressive Q1 CY2026 - StockStory",
-                "sources_scanned": 20,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
+                "news_summary": "Sirius XM Holdings Inc. stock outperforms competitors on strong trading day - MarketWatch | Are Consumer Discretionary Stocks Lagging  Afya (AFYA) This Year? | Sirius XM Holdings Inc (SIRI) Stock Up 3.0% and Still Undervalued -- GF Score: 76/100 - GuruFocus",
+                "sources_scanned": 19,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
             },
             "technical": {
-                "signal_strength": 0.4,
-                "setup_type": "breakout_watch",
+                "signal_strength": 0.0,
+                "setup_type": "none",
                 "trend_direction": "up",
                 "key_levels": {
-                    "support": 112.94,
-                    "resistance": 134.98
+                    "support": 21.94,
+                    "resistance": 25.91
                 },
                 "indicators": {
-                    "rsi": 78.46,
-                    "macd_hist": 1.3627,
-                    "ema_20": 124.63,
-                    "ema_50": 120.94
+                    "rsi": 75.93,
+                    "macd_hist": 0.1396,
+                    "ema_20": 23.58,
+                    "ema_50": 22.65
                 },
-                "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:27.971596+00:00"
+                "volume_confirmation": true,
+                "analyzed_at": "2026-04-20 01:33:48.828943+00:00"
             },
             "risk": null,
             "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
         },
-        "LYV": {
-            "ticker": "LYV",
+        "BK": {
+            "ticker": "BK",
             "screener_meta": {
-                "price": 160.28,
-                "volume": 2388222,
-                "avg_volume_3m": 3058755,
+                "price": 135.1,
+                "volume": 6778199,
+                "avg_volume_3m": 3777751,
                 "vol_ratio": 1.79,
-                "market_cap": 37634052096,
+                "market_cap": 92979470336,
                 "beta": null,
-                "ema_50": 155.8094,
-                "ema_200": 151.5219,
-                "week52_high": 175.25,
-                "week52_low": 122.08,
-                "week52_chg_pct": 22.480738,
-                "dist_from_high": 0.0854,
+                "ema_50": 120.4006,
+                "ema_200": 111.545,
+                "week52_high": 137.54,
+                "week52_low": 73.55,
+                "week52_chg_pct": 82.46894,
+                "dist_from_high": 0.0177,
                 "range_position": null,
                 "sector": null,
                 "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
+            },
+            "fundamental": {
+                "quality_flag": "pass",
+                "valuation_stance": "fair",
+                "earnings_momentum": "accelerating",
+                "pe_ratio": 16.741018,
+                "debt_to_equity": null,
+                "revenue_growth_qoq": 0.134,
+                "catalyst_dates": [],
+                "insider_activity": "neutral",
+                "short_interest_pct": 0.0001,
+                "summary": "BK shows accelerating earnings momentum with a fair valuation.",
+                "analyzed_at": "2026-04-20 01:33:51.502636+00:00"
+            },
+            "sentiment": {
+                "score": "0.308",
+                "confidence": 0.87,
+                "direction": "bullish",
+                "catalyst_flags": [
+                    "earnings_beat",
+                    "upgrade",
+                    "buyback"
+                ],
+                "news_summary": "Bank of New York Mellon (BK) Is Up 5.9% After Authorizing New $10B Buyback And Highlighting AI Integration - simplywall.st | Bank of New York Mellon Corp (BK) Q1 2026 Earnings Call Highlights: Record Revenue and AI ... | BK Q1 Deep Dive: AI Strategy, Diversified Growth, and Multi-Segment Expansion Drive Outperformance",
+                "sources_scanned": 20,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
+            },
+            "technical": {
+                "signal_strength": 0.0,
+                "setup_type": "none",
+                "trend_direction": "up",
+                "key_levels": {
+                    "support": 113.76,
+                    "resistance": 137.54
+                },
+                "indicators": {
+                    "rsi": 79.48,
+                    "macd_hist": 1.3902,
+                    "ema_20": 125.69,
+                    "ema_50": 121.52
+                },
+                "volume_confirmation": false,
+                "analyzed_at": "2026-04-20 01:33:49.012159+00:00"
+            },
+            "risk": null,
+            "analysis_status": "pending",
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
+        },
+        "APLE": {
+            "ticker": "APLE",
+            "screener_meta": {
+                "price": 13.0,
+                "volume": 5466125,
+                "avg_volume_3m": 3038995,
+                "vol_ratio": 1.8,
+                "market_cap": 3068594176,
+                "beta": null,
+                "ema_50": 12.0954,
+                "ema_200": 12.06755,
+                "week52_high": 13.27,
+                "week52_low": 10.85,
+                "week52_chg_pct": 10.0762005,
+                "dist_from_high": 0.0203,
+                "range_position": null,
+                "sector": null,
+                "industry": null,
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
+            },
+            "fundamental": {
+                "quality_flag": "flag",
+                "valuation_stance": "fair",
+                "earnings_momentum": "flat",
+                "pe_ratio": 17.567568,
+                "debt_to_equity": 52.838,
+                "revenue_growth_qoq": -0.02,
+                "catalyst_dates": [],
+                "insider_activity": "neutral",
+                "short_interest_pct": 0.16700001,
+                "summary": "APLE shows flat earnings momentum with a fair valuation.",
+                "analyzed_at": "2026-04-20 01:33:51.730936+00:00"
+            },
+            "sentiment": {
+                "score": "0.231",
+                "confidence": 0.87,
+                "direction": "bullish",
+                "catalyst_flags": [
+                    "earnings_beat",
+                    "upgrade"
+                ],
+                "news_summary": "5 Undervalued Price-to-Sales Stocks With Solid Upside Potential | 5 Bargain Stocks With Low Price-to-Sales Set to Deliver Strong Upside | Apple Stock (AAPL) Gains after BNP Paribas Analyst Upgrades Rating to Buy - TipRanks",
+                "sources_scanned": 20,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
+            },
+            "technical": {
+                "signal_strength": 0.8,
+                "setup_type": "breakout_watch",
+                "trend_direction": "up",
+                "key_levels": {
+                    "support": 11.35,
+                    "resistance": 13.06
+                },
+                "indicators": {
+                    "rsi": 72.1,
+                    "macd_hist": 0.1323,
+                    "ema_20": 12.18,
+                    "ema_50": 11.99
+                },
+                "volume_confirmation": true,
+                "analyzed_at": "2026-04-20 01:33:49.149014+00:00"
+            },
+            "risk": null,
+            "analysis_status": "pending",
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
+        },
+        "CALY": {
+            "ticker": "CALY",
+            "screener_meta": {
+                "price": 15.36,
+                "volume": 5574167,
+                "avg_volume_3m": 3036187,
+                "vol_ratio": 1.84,
+                "market_cap": 2827687936,
+                "beta": null,
+                "ema_50": 13.9324,
+                "ema_200": 11.4399,
+                "week52_high": 16.65,
+                "week52_low": 5.87,
+                "week52_chg_pct": 140.75233,
+                "dist_from_high": 0.0775,
+                "range_position": null,
+                "sector": null,
+                "industry": null,
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
+            },
+            "fundamental": {
+                "quality_flag": "flag",
+                "valuation_stance": "stretched",
+                "earnings_momentum": "accelerating",
+                "pe_ratio": 73.14286,
+                "debt_to_equity": 80.917,
+                "revenue_growth_qoq": -0.602,
+                "catalyst_dates": [],
+                "insider_activity": "neutral",
+                "short_interest_pct": 0.045300003,
+                "summary": "CALY shows accelerating earnings momentum with a stretched valuation.",
+                "analyzed_at": "2026-04-20 01:33:51.901810+00:00"
+            },
+            "sentiment": {
+                "score": "-0.146",
+                "confidence": 0.87,
+                "direction": "bearish",
+                "catalyst_flags": [
+                    "earnings_miss"
+                ],
+                "news_summary": "Leonard Green Nears $3 Billion Cumming Deal As PE Sales Fall Over One-Third | Callaway Golf (CALY) Valuation Check After Revenue Miss And Weaker Full Year Guidance - simplywall.st | Are Consumer Discretionary Stocks Lagging  Callaway Golf Company (CALY) This Year?",
+                "sources_scanned": 17,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
+            },
+            "technical": {
+                "signal_strength": 0.0,
+                "setup_type": "none",
+                "trend_direction": "up",
+                "key_levels": {
+                    "support": 12.96,
+                    "resistance": 15.53
+                },
+                "indicators": {
+                    "rsi": 64.87,
+                    "macd_hist": 0.1113,
+                    "ema_20": 14.11,
+                    "ema_50": 13.83
+                },
+                "volume_confirmation": true,
+                "analyzed_at": "2026-04-20 01:33:49.381008+00:00"
+            },
+            "risk": null,
+            "analysis_status": "pending",
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
+        },
+        "RVMD": {
+            "ticker": "RVMD",
+            "screener_meta": {
+                "price": 148.63,
+                "volume": 4757704,
+                "avg_volume_3m": 2907777,
+                "vol_ratio": 1.64,
+                "market_cap": 31432970240,
+                "beta": null,
+                "ema_50": 103.0878,
+                "ema_200": 71.1878,
+                "week52_high": 155.7,
+                "week52_low": 34.0,
+                "week52_chg_pct": 306.5372,
+                "dist_from_high": 0.0454,
+                "range_position": null,
+                "sector": null,
+                "industry": null,
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
             },
             "fundamental": {
                 "quality_flag": "flag",
                 "valuation_stance": "fair",
                 "earnings_momentum": "flat",
                 "pe_ratio": null,
-                "debt_to_equity": 572.032,
-                "revenue_growth_qoq": 0.111,
+                "debt_to_equity": 26.185,
+                "revenue_growth_qoq": null,
                 "catalyst_dates": [],
                 "insider_activity": "neutral",
-                "short_interest_pct": 0.1297,
-                "summary": "LYV shows flat earnings momentum with a fair valuation.",
-                "analyzed_at": "2026-04-16 16:20:30.398951+00:00"
+                "short_interest_pct": 0.082399994,
+                "summary": "RVMD shows flat earnings momentum with a fair valuation.",
+                "analyzed_at": "2026-04-20 01:33:52.142731+00:00"
             },
             "sentiment": {
-                "score": "-0.471",
+                "score": "0.354",
                 "confidence": 0.87,
-                "direction": "bearish",
-                "catalyst_flags": [],
-                "news_summary": "Live Nation (LYV) Stock Drops 6% After Jury Confirms Ticketmaster Monopoly - CoinCentral | Live Nation (LYV) Stock Drops After Jury Finds Ticketmaster Monopoly, Breakup Risk Looms - TipRanks | Live Nation Verdict Finds $1.72 Per Ticket Overcharge In Antitrust Case",
+                "direction": "bullish",
+                "catalyst_flags": [
+                    "acquisition"
+                ],
+                "news_summary": "RVMD Stock Rallies 41% on Positive Phase III Pancreatic Cancer Data | Revolution Medicines (RVMD) Is Up 42.9% After Phase 3 Daraxonrasib Survival Data And $750M Equity Raise \u2013 Has The Bull Case Changed? | Revolution Medicines (RVMD) Jumps 54% on Stellar Drug Trial Results",
                 "sources_scanned": 19,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
             },
             "technical": {
                 "signal_strength": 0.0,
                 "setup_type": "none",
                 "trend_direction": "up",
                 "key_levels": {
-                    "support": 144.0,
-                    "resistance": 168.55
+                    "support": 91.52,
+                    "resistance": 155.7
                 },
                 "indicators": {
-                    "rsi": 52.94,
-                    "macd_hist": 0.4962,
-                    "ema_20": 158.39,
-                    "ema_50": 155.41
+                    "rsi": 82.38,
+                    "macd_hist": 6.4104,
+                    "ema_20": 116.64,
+                    "ema_50": 105.61
                 },
                 "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:28.084956+00:00"
+                "analyzed_at": "2026-04-20 01:33:49.492144+00:00"
             },
             "risk": null,
             "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
         },
-        "SEE": {
-            "ticker": "SEE",
+        "APG": {
+            "ticker": "APG",
             "screener_meta": {
-                "price": 42.15,
-                "volume": 2269392,
-                "avg_volume_3m": 2965969,
-                "vol_ratio": 1.75,
-                "market_cap": 6211799552,
+                "price": 46.75,
+                "volume": 7629160,
+                "avg_volume_3m": 2822043,
+                "vol_ratio": 2.7,
+                "market_cap": 20170571776,
                 "beta": null,
-                "ema_50": 41.941,
-                "ema_200": 37.3929,
-                "week52_high": 44.27,
-                "week52_low": 25.64,
-                "week52_chg_pct": 59.65909,
-                "dist_from_high": 0.0479,
+                "ema_50": 43.0134,
+                "ema_200": 38.3986,
+                "week52_high": 46.89,
+                "week52_low": 22.16,
+                "week52_chg_pct": 108.02434,
+                "dist_from_high": 0.003,
                 "range_position": null,
                 "sector": null,
                 "industry": null,
-                "screened_at": "2026-04-16T12:20:25.776034-04:00"
+                "screened_at": "2026-04-19T21:33:46.494815-04:00"
             },
             "fundamental": {
-                "quality_flag": "flag",
-                "valuation_stance": "cheap",
-                "earnings_momentum": "accelerating",
-                "pe_ratio": 14.096991,
-                "debt_to_equity": 331.321,
-                "revenue_growth_qoq": 0.021,
+                "quality_flag": "pass",
+                "valuation_stance": "fair",
+                "earnings_momentum": "flat",
+                "pe_ratio": null,
+                "debt_to_equity": 90.141,
+                "revenue_growth_qoq": 0.138,
                 "catalyst_dates": [],
                 "insider_activity": "neutral",
-                "short_interest_pct": 0.1028,
-                "summary": "SEE shows accelerating earnings momentum with a cheap valuation.",
-                "analyzed_at": "2026-04-16 16:20:30.630469+00:00"
+                "short_interest_pct": 0.02,
+                "summary": "APG shows flat earnings momentum with a fair valuation.",
+                "analyzed_at": "2026-04-20 01:33:52.401433+00:00"
             },
             "sentiment": {
-                "score": "-0.07",
+                "score": "0.255",
                 "confidence": 0.87,
-                "direction": "bearish",
-                "catalyst_flags": [
-                    "earnings_beat",
-                    "downgrade",
-                    "acquisition"
-                ],
-                "news_summary": "$CRDO stock is down 9% today. Here's what we see in our data. - Quiver Quantitative | $GEVO stock is down 14% today. Here's what we see in our data. - Quiver Quantitative | AI and War Spook Buyers for Private-Equity Firms Itching to Sell",
-                "sources_scanned": 20,
-                "analyzed_at": "2026-04-16T16:20:30.631871+00:00"
+                "direction": "bullish",
+                "catalyst_flags": [],
+                "news_summary": "APi Group Corp (APG) Stock Up 5.3% but GF Value Says Overvalued -- GF Score: 81/100 - GuruFocus | APi Group (APG) Shows Commitment Towards AI-Related Initiatives | APi Group (APG) Valuation Check After Strong Recent Share Price Momentum",
+                "sources_scanned": 18,
+                "analyzed_at": "2026-04-20T01:33:52.402975+00:00"
             },
             "technical": {
-                "signal_strength": 0.4,
+                "signal_strength": 0.8,
                 "setup_type": "breakout_watch",
                 "trend_direction": "up",
                 "key_levels": {
-                    "support": 41.6,
-                    "resistance": 42.15
+                    "support": 38.83,
+                    "resistance": 46.89
                 },
                 "indicators": {
-                    "rsi": 69.87,
-                    "macd_hist": 0.0115,
-                    "ema_20": 41.99,
-                    "ema_50": 41.69
+                    "rsi": 67.25,
+                    "macd_hist": 0.4877,
+                    "ema_20": 43.43,
+                    "ema_50": 42.58
                 },
-                "volume_confirmation": false,
-                "analyzed_at": "2026-04-16 16:20:28.405085+00:00"
+                "volume_confirmation": true,
+                "analyzed_at": "2026-04-20 01:33:49.753713+00:00"
             },
             "risk": null,
             "analysis_status": "pending",
-            "last_updated": "2026-04-16T16:20:30.631871+00:00"
+            "last_updated": "2026-04-20T01:33:52.402975+00:00"
         }
     },
     "portfolio": {

@@ -40,8 +40,8 @@ def build_decision_prompt(state: dict) -> str:
         risk        = analysis.get("risk") or {}
 
         # Skip if risk agent vetoed — Decision agent never overrides risk
-        # if risk.get("verdict") == "vetoed":
-        #     continue
+        if risk.get("verdict") == "vetoed":
+            continue
 
         # Skip if analysis is incomplete
         # status = analysis.get("analysis_status", "pending")
@@ -95,18 +95,18 @@ def build_decision_prompt(state: dict) -> str:
     Key levels:     support=${technical.get('key_levels', {}).get('support', 'N/A')}, resistance=${technical.get('key_levels', {}).get('resistance', 'N/A')}""" \
         if technical else "  Technical: Not analyzed"
 
-#         risk_section = f"""
-#   Risk:
-#     Verdict:        {risk.get('verdict', 'N/A')}
-#     Position size:  {risk.get('position_size_shares', 'N/A')} shares (${risk.get('position_size_usd', 0):.0f})
-#     Stop loss:      ${risk.get('stop_loss', 'N/A')}
-#     Take profit:    ${risk.get('take_profit', 'N/A')}
-#     Risk/reward:    {risk.get('risk_reward_ratio', 'N/A')}:1
-#     Portfolio risk: {risk.get('portfolio_risk_pct', 0)*100:.1f}% of equity""" \
-#         if risk else "  Risk: Not analyzed"
+        risk_section = f"""
+  Risk:
+    Verdict:        {risk.get('verdict', 'N/A')}
+    Position size:  {risk.get('position_size_shares', 'N/A')} shares (${risk.get('position_size_usd', 0):.0f})
+    Stop loss:      ${risk.get('stop_loss', 'N/A')}
+    Take profit:    ${risk.get('take_profit', 'N/A')}
+    Risk/reward:    {risk.get('risk_reward_ratio', 'N/A')}:1
+    Portfolio risk: {risk.get('portfolio_risk_pct', 0)*100:.1f}% of equity""" \
+        if risk else "  Risk: Not analyzed"
 
         ticker_blocks.append(f"""
---- {ticker} ---{screener_section}{fundamental_section}{sentiment_section}{technical_section}
+--- {ticker} ---{screener_section}{fundamental_section}{sentiment_section}{technical_section}{risk_section}
 """)
 
     all_tickers = "\n".join(ticker_blocks) if ticker_blocks else "No tickers passed all filters."
@@ -164,5 +164,3 @@ Return your response as a JSON array only — no preamble, no explanation outsid
 Sort by rank (1 = highest conviction).
 """
     return prompt
-
-

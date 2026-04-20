@@ -172,7 +172,7 @@ class SignalScores(BaseModel):
     fundamental: float
 
 class TradeDecision(BaseModel):
-    rank: int
+    rank: int | None
     ticker: str
     decision: Literal["strong_buy", "buy", "watch", "sell", "pass"]
     confidence: float

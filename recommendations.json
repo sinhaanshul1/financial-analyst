@@ -1,3 +1,244 @@
 {
-    "recommendations": []
+    "recommendations": [
+        {
+            "rank": 1,
+            "ticker": "FNB",
+            "decision": "strong_buy",
+            "confidence": 0.9,
+            "entry_price": 17.94,
+            "stop_loss": 17.0,
+            "take_profit": 19.5,
+            "position_size_usd": 70.0,
+            "hold_days_est": 7,
+            "primary_signal": "Fundamental (cheap valuation, strong growth) & Sentiment (buyback, earnings beat)",
+            "signal_scores": {
+                "technical": 0.7,
+                "sentiment": 0.8,
+                "fundamental": 0.8
+            },
+            "note": "Strong fundamentals with cheap valuation, accelerating earnings, and robust revenue growth. Bullish sentiment is high due to a recent buyback announcement and strong EPS growth. Technicals show a clear uptrend with healthy RSI (62.12) and volume confirmation, positioning it well for a breakout above resistance at $18.22. This offers a compelling risk/reward for a swing trade.",
+            "risks": "Potential for resistance to hold, general market downturn, unexpected negative news. Banking sector specific risks.",
+            "watchlist_reason": null
+        },
+        {
+            "rank": 2,
+            "ticker": "CFG",
+            "decision": "buy",
+            "confidence": 0.85,
+            "entry_price": 64.45,
+            "stop_loss": 61.0,
+            "take_profit": 69.0,
+            "position_size_usd": 70.0,
+            "hold_days_est": 7,
+            "primary_signal": "Sentiment (earnings beat, analyst upgrade) & Fundamental (strong growth)",
+            "signal_scores": {
+                "technical": 0.6,
+                "sentiment": 0.9,
+                "fundamental": 0.8
+            },
+            "note": "Excellent fundamentals with strong revenue growth and accelerating earnings. Sentiment is very bullish, driven by an earnings beat and analyst upgrade. Technicals show a solid uptrend with a healthy RSI (63.57) and price approaching resistance at $66.06. While volume confirmation is currently absent, the overall strength suggests a high probability of a breakout.",
+            "risks": "Resistance holding without strong volume, general market pullback, banking sector specific risks.",
+            "watchlist_reason": null
+        },
+        {
+            "rank": 3,
+            "ticker": "APG",
+            "decision": "watch",
+            "confidence": 0.8,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Technical (breakout watch with volume) & Sentiment (AI initiatives)",
+            "signal_scores": {
+                "technical": 0.8,
+                "sentiment": 0.7,
+                "fundamental": 0.6
+            },
+            "note": "Good fundamentals with strong revenue growth and positive sentiment from AI initiatives. Technicals show a strong breakout watch setup with volume confirmation, healthy RSI (67.25), and price right at resistance ($46.89). This is a promising setup, but we are prioritizing other opportunities for immediate entry due to limited capital.",
+            "risks": "Resistance holding, general market downturn, unexpected negative news.",
+            "watchlist_reason": "Prioritizing other high-conviction trades due to limited capital. Will re-evaluate if FNB or CFG don't trigger or if APG shows further strength."
+        },
+        {
+            "rank": 4,
+            "ticker": "UMC",
+            "decision": "watch",
+            "confidence": 0.6,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Sentiment (strong positive news)",
+            "signal_scores": {
+                "technical": 0.3,
+                "sentiment": 0.8,
+                "fundamental": 0.7
+            },
+            "note": "Strong bullish sentiment and good fundamentals, but technicals show overbought conditions (RSI 76.64) and price is near resistance ($11.86) without a clear breakout setup or volume confirmation. A pullback or consolidation would offer a better entry.",
+            "risks": "Overbought conditions, potential for pullback from resistance, lack of technical entry signal.",
+            "watchlist_reason": "Waiting for a better technical entry point after potential pullback or clear breakout with volume confirmation."
+        },
+        {
+            "rank": 5,
+            "ticker": "SIRI",
+            "decision": "watch",
+            "confidence": 0.65,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Fundamental (cheap valuation)",
+            "signal_scores": {
+                "technical": 0.4,
+                "sentiment": 0.6,
+                "fundamental": 0.7
+            },
+            "note": "Good fundamentals with cheap valuation and positive sentiment from earnings beat and upgrade. Technicals show an uptrend with volume confirmation, but RSI is overbought (75.93) and price is near resistance ($25.91). A pullback or consolidation would provide a better entry.",
+            "risks": "Overbought conditions, potential for pullback from resistance, limited upside if resistance holds.",
+            "watchlist_reason": "Waiting for a better technical entry point after potential pullback or clear breakout with sustained momentum."
+        },
+        {
+            "rank": 6,
+            "ticker": "BK",
+            "decision": "watch",
+            "confidence": 0.7,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Sentiment (strong news, buyback, AI)",
+            "signal_scores": {
+                "technical": 0.3,
+                "sentiment": 0.9,
+                "fundamental": 0.8
+            },
+            "note": "Excellent fundamentals and very strong bullish sentiment with earnings beat, buyback, and AI integration news. Technicals show a strong uptrend, but the stock is very overbought (RSI 79.48) and approaching resistance ($137.54) without volume confirmation. A pullback or consolidation is likely needed for a safer entry.",
+            "risks": "Extreme overbought conditions, potential for pullback from resistance, lack of volume confirmation for breakout.",
+            "watchlist_reason": "Waiting for a better technical entry point after potential pullback or clear breakout with sustained momentum."
+        },
+        {
+            "rank": 7,
+            "ticker": "APLE",
+            "decision": "watch",
+            "confidence": 0.55,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Technical (breakout watch)",
+            "signal_scores": {
+                "technical": 0.5,
+                "sentiment": 0.7,
+                "fundamental": -0.5
+            },
+            "note": "Technicals show a breakout watch setup with volume confirmation, but the stock is overbought (RSI 72.1) and right at resistance ($13.06). Fundamentals are weak with a quality flag and negative revenue growth, which adds risk. Sentiment is positive.",
+            "risks": "Weak fundamentals, overbought conditions, resistance holding, potential for false breakout.",
+            "watchlist_reason": "Waiting for a clear breakout and confirmation, or a pullback to a healthier RSI, while monitoring fundamental improvements."
+        },
+        {
+            "rank": 8,
+            "ticker": "STM",
+            "decision": "watch",
+            "confidence": 0.5,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Technical (breakout watch, but overbought)",
+            "signal_scores": {
+                "technical": 0.4,
+                "sentiment": 0.5,
+                "fundamental": -0.5
+            },
+            "note": "Technicals show a breakout watch setup with strong volume confirmation and an uptrend, but the stock is extremely overbought (RSI 80.43) and valuation is stretched. This suggests high risk for a swing entry.",
+            "risks": "Extreme overbought conditions, stretched valuation, potential for sharp pullback, high P/E.",
+            "watchlist_reason": "Waiting for a pullback or consolidation to a more reasonable RSI level before considering an entry, despite the breakout watch."
+        },
+        {
+            "rank": 9,
+            "ticker": "RVMD",
+            "decision": "watch",
+            "confidence": 0.6,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Sentiment (major positive news)",
+            "signal_scores": {
+                "technical": 0.2,
+                "sentiment": 0.9,
+                "fundamental": -0.3
+            },
+            "note": "Extremely strong bullish sentiment driven by positive Phase III drug trial data and acquisition news, leading to a massive rally. However, the stock is extremely overbought (RSI 82.38) and approaching resistance. Fundamentals are weak/incomplete. This is a high-risk entry after a significant move.",
+            "risks": "Extreme overbought conditions, potential for sharp pullback/profit-taking, fundamental uncertainty, chasing a parabolic move.",
+            "watchlist_reason": "Waiting for a significant pullback or consolidation to a healthier technical level, or for more clarity on fundamentals, before considering an entry."
+        },
+        {
+            "rank": 10,
+            "ticker": "AA",
+            "decision": "pass",
+            "confidence": 0.3,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Sentiment (earnings miss) and Fundamental (negative revenue growth, quality flag)",
+            "signal_scores": {
+                "technical": -0.2,
+                "sentiment": -0.3,
+                "fundamental": -0.6
+            },
+            "note": "Weak fundamentals with a quality flag and negative revenue growth. Sentiment is bearish due to an earnings miss. Technicals are sideways with negative MACD, indicating no clear bullish momentum. Not suitable for a swing trade.",
+            "risks": "Continued negative earnings, lack of bullish catalysts, sideways trend could turn bearish.",
+            "watchlist_reason": null
+        },
+        {
+            "rank": 11,
+            "ticker": "ON",
+            "decision": "pass",
+            "confidence": 0.3,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Fundamental (poor quality, valuation, revenue growth)",
+            "signal_scores": {
+                "technical": 0.3,
+                "sentiment": 0.0,
+                "fundamental": -0.8
+            },
+            "note": "Fundamentals are weak with a quality flag, stretched valuation, negative revenue growth, and a very high P/E. Technicals show extremely overbought conditions (RSI 81.35) despite a breakout watch setup. Sentiment is neutral. High risk, not suitable for a swing trade.",
+            "risks": "Poor fundamental health, extreme overbought conditions, high P/E, negative revenue growth, potential for sharp correction.",
+            "watchlist_reason": null
+        },
+        {
+            "rank": 12,
+            "ticker": "CALY",
+            "decision": "pass",
+            "confidence": 0.2,
+            "entry_price": null,
+            "stop_loss": null,
+            "take_profit": null,
+            "position_size_usd": null,
+            "hold_days_est": null,
+            "primary_signal": "Fundamental (very poor revenue growth, valuation, quality) and Sentiment (earnings miss)",
+            "signal_scores": {
+                "technical": 0.5,
+                "sentiment": -0.6,
+                "fundamental": -0.9
+            },
+            "note": "Very weak fundamentals with a quality flag, stretched valuation, and extremely negative revenue growth. Sentiment is bearish due to an earnings miss. Despite a technical uptrend, the fundamental and sentiment headwinds make this a high-risk, unappealing swing trade.",
+            "risks": "Very poor fundamental health, negative revenue growth, stretched valuation, bearish sentiment, potential for further downside.",
+            "watchlist_reason": null
+        }
+    ]
 }
